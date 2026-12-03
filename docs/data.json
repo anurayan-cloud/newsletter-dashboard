@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T05:50:39.261Z",
+  "lastUpdated": "2026-12-03T06:51:41.099Z",
   "dataCenter": "in",
   "campaigns": [
     {
@@ -38,12 +38,12 @@
       "unsubscribed": 1,
       "spam": 0,
       "forwards": 0,
-      "replies": 0,
+      "replies": 1,
       "bounced": 9,
       "openRate": 8.2,
       "openRateWithBots": 8.2,
       "clickRate": 0.1,
-      "replyRate": 0,
+      "replyRate": 0.1,
       "bounceRate": 0.6
     },
     {
@@ -2132,12 +2132,12 @@
       "delivered": 2087,
       "opened": 220,
       "clicked": 2,
-      "replies": 1,
+      "replies": 2,
       "unsubscribed": 3,
       "bounced": 13,
       "openRate": 10.5,
       "clickRate": 0.1,
-      "replyRate": 0
+      "replyRate": 0.1
     },
     {
       "period": "2026-11",
@@ -2358,7 +2358,7 @@
       "delivered": 19741,
       "opened": 2615,
       "clicked": 78,
-      "replies": 61,
+      "replies": 62,
       "unsubscribed": 10,
       "bounced": 187,
       "openRate": 13.2,
