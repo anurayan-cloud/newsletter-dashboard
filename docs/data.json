@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T09:22:29.271Z",
+  "lastUpdated": "2026-12-05T09:55:21.709Z",
   "dataCenter": "in",
   "campaigns": [
     {
@@ -30,21 +30,21 @@
       "audience": "Marketing",
       "sentDate": "2026-12-02T00:03:25.000Z",
       "sent": 1516,
-      "delivered": 1507,
+      "delivered": 1506,
       "opened": 130,
       "opensWithBots": 130,
-      "unopened": 1377,
+      "unopened": 1376,
       "clicked": 2,
       "unsubscribed": 1,
       "spam": 0,
       "forwards": 0,
       "replies": 1,
-      "bounced": 9,
+      "bounced": 10,
       "openRate": 8.6,
       "openRateWithBots": 8.6,
       "clickRate": 0.1,
       "replyRate": 0.1,
-      "bounceRate": 0.6
+      "bounceRate": 0.7
     },
     {
       "campaignKey": "3z5e2a5badad636a69443d9943e182ed29afcddf4e7b9f9d78375eabb389bea59d",
@@ -2129,12 +2129,12 @@
       "sortKey": 24323,
       "newsletters": 2,
       "sent": 2100,
-      "delivered": 2087,
+      "delivered": 2086,
       "opened": 242,
       "clicked": 2,
       "replies": 2,
       "unsubscribed": 4,
-      "bounced": 13,
+      "bounced": 14,
       "openRate": 11.6,
       "clickRate": 0.1,
       "replyRate": 0.1
@@ -2355,12 +2355,12 @@
       "sortKey": 8107,
       "newsletters": 18,
       "sent": 19928,
-      "delivered": 19741,
+      "delivered": 19740,
       "opened": 2645,
       "clicked": 78,
       "replies": 62,
       "unsubscribed": 11,
-      "bounced": 187,
+      "bounced": 188,
       "openRate": 13.4,
       "clickRate": 0.4,
       "replyRate": 0.3
