@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T00:45:12.147Z",
+  "lastUpdated": "2026-12-07T01:15:37.462Z",
   "dataCenter": "in",
   "campaigns": [
     {
@@ -31,9 +31,9 @@
       "sentDate": "2026-12-02T00:03:25.000Z",
       "sent": 1516,
       "delivered": 1506,
-      "opened": 132,
-      "opensWithBots": 132,
-      "unopened": 1374,
+      "opened": 133,
+      "opensWithBots": 133,
+      "unopened": 1373,
       "clicked": 2,
       "unsubscribed": 1,
       "spam": 0,
@@ -2130,7 +2130,7 @@
       "newsletters": 2,
       "sent": 2100,
       "delivered": 2086,
-      "opened": 248,
+      "opened": 249,
       "clicked": 2,
       "replies": 2,
       "unsubscribed": 4,
@@ -2356,7 +2356,7 @@
       "newsletters": 18,
       "sent": 19928,
       "delivered": 19740,
-      "opened": 2656,
+      "opened": 2657,
       "clicked": 78,
       "replies": 62,
       "unsubscribed": 11,
