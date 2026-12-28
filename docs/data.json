@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:35:13.225Z",
+  "lastUpdated": "2026-12-28T17:06:04.775Z",
   "dataCenter": "in",
   "campaigns": [
     {
@@ -154,6 +154,28 @@
       "openRateWithBots": 9.1,
       "clickRate": 0.8,
       "replyRate": 0.1,
+      "bounceRate": 0.7
+    },
+    {
+      "campaignKey": "3z6ea75a579b34bd31de2213a3c0e24ddb6b62746343f351c77025817bb06cdcf3",
+      "campaignName": "Newsletter_ 5th to 11th December 2026",
+      "audience": "Doctors",
+      "sentDate": "2026-12-02T00:06:10.000Z",
+      "sent": 584,
+      "delivered": 580,
+      "opened": 126,
+      "opensWithBots": 126,
+      "unopened": 454,
+      "clicked": 0,
+      "unsubscribed": 4,
+      "spam": 0,
+      "forwards": 0,
+      "replies": 1,
+      "bounced": 4,
+      "openRate": 21.7,
+      "openRateWithBots": 21.7,
+      "clickRate": 0,
+      "replyRate": 0.2,
       "bounceRate": 0.7
     },
     {
@@ -2204,9 +2226,9 @@
     }
   ],
   "comparison": {
-    "totalNewsletters": 100,
-    "totalSent": 121019,
-    "avgOpenRate": 13.5,
+    "totalNewsletters": 101,
+    "totalSent": 121603,
+    "avgOpenRate": 13.6,
     "avgClickRate": 0.5,
     "avgReplyRate": 0.5,
     "bestOpenRate": {
@@ -2259,16 +2281,16 @@
       "period": "2026-12",
       "label": "Dec 2026",
       "sortKey": 24323,
-      "newsletters": 8,
-      "sent": 10241,
-      "delivered": 9535,
-      "opened": 977,
+      "newsletters": 9,
+      "sent": 10825,
+      "delivered": 10115,
+      "opened": 1103,
       "clicked": 185,
-      "replies": 8,
-      "unsubscribed": 3,
-      "bounced": 706,
-      "openRate": 10.2,
-      "clickRate": 1.9,
+      "replies": 9,
+      "unsubscribed": 7,
+      "bounced": 710,
+      "openRate": 10.9,
+      "clickRate": 1.8,
       "replyRate": 0.1
     },
     {
@@ -2485,17 +2507,17 @@
       "period": "2026-Q4",
       "label": "Q4 2026",
       "sortKey": 8107,
-      "newsletters": 24,
-      "sent": 28069,
-      "delivered": 27189,
-      "opened": 3393,
+      "newsletters": 25,
+      "sent": 28653,
+      "delivered": 27769,
+      "opened": 3519,
       "clicked": 262,
-      "replies": 68,
-      "unsubscribed": 10,
-      "bounced": 880,
-      "openRate": 12.5,
-      "clickRate": 1,
-      "replyRate": 0.3
+      "replies": 69,
+      "unsubscribed": 14,
+      "bounced": 884,
+      "openRate": 12.7,
+      "clickRate": 0.9,
+      "replyRate": 0.2
     },
     {
       "period": "2026-Q3",
